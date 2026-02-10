@@ -1,0 +1,74 @@
+# ===============================
+# Unity generated folders (CRITICAL)
+# ===============================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# ===============================
+# IDE / Editor files
+# ===============================
+.vs/
+.idea/
+.consulo/
+.gradle/
+
+# Visual Studio / Rider generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===============================
+# Unity meta files (generated)
+# ===============================
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ===============================
+# OS junk
+# ===============================
+.DS_Store
+Thumbs.db
+.utmp/
+
+# ===============================
+# Builds / exports
+# ===============================
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+ExportedObj/
+
+# ===============================
+# Crash / logs
+# ===============================
+sysinfo.txt
+crashlytics-build.properties
+
+# ===============================
+# Addressables / streaming assets
+# ===============================
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+[Aa]ssets/[Ss]treamingAssets/aa.meta
+[Aa]ssets/[Ss]treamingAssets/aa/*
+
